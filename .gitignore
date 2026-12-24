@@ -1,0 +1,14 @@
+.venv/
+.venv-wsl/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+data/raw/*
+!data/raw/.gitkeep
+data/external/*
+!data/external/.gitkeep
+artifacts/
+results/predictions/
+results/splits/
+tmp/

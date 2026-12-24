@@ -1,0 +1,9 @@
+{
+  "source": "https://www.kaggle.com/datasets/diraf0/sloan-digital-sky-survey-dr18",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/diraf0/sloan-digital-sky-survey-dr18",
+  "checked_at_utc": "2026-12-23T13:19:40.507666+00:00",
+  "file": "data/raw/SDSS_DR18.csv",
+  "sha256": "fc8aeac8176af9b37a46b2bff7798c06bb9ae779099afff6bfdfc85cc156911e",
+  "bytes": 36248326,
+  "license_note": "See original Kaggle dataset and SDSS acknowledgement/data-use pages; data are not redistributed in Git."
+}

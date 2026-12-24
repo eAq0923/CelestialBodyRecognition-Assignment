@@ -1,0 +1,151 @@
+{
+  "records": [
+    {
+      "source_row": 75495,
+      "local_label": "GALAXY",
+      "ra": 1.225120284,
+      "dec": -8.894645771,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=1.225120284&dec=-8.894645771&scale=0.4&width=256&height=256",
+      "file": "data/external/GALAXY_75495.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.268346+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "54ae1882d66d687d355efdc2c38944c07faf4e75d678c3ee8762586bec1462b7",
+      "bytes": 6933
+    },
+    {
+      "source_row": 78346,
+      "local_label": "GALAXY",
+      "ra": 171.6718906,
+      "dec": 63.48251352,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=171.6718906&dec=63.48251352&scale=0.4&width=256&height=256",
+      "file": "data/external/GALAXY_78346.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.268637+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "9df027ff2b7817d166c5ec9334c644789b592e7e73e56af114cb9a1a65882370",
+      "bytes": 6392
+    },
+    {
+      "source_row": 27690,
+      "local_label": "GALAXY",
+      "ra": 169.8562412,
+      "dec": 2.8869133,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=169.8562412&dec=2.8869133&scale=0.4&width=256&height=256",
+      "file": "data/external/GALAXY_27690.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.268847+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "1104dffbd330dbb348e919eec2a2a31f73d098fb5669f23d81b4890188cdf05e",
+      "bytes": 5489
+    },
+    {
+      "source_row": 60676,
+      "local_label": "QSO",
+      "ra": 7.374506277,
+      "dec": 14.83514985,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=7.374506277&dec=14.83514985&scale=0.4&width=256&height=256",
+      "file": "data/external/QSO_60676.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.280108+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "3ff6c39d108877621f15e09f492a01209f4ea05f88368bee9dd88a1fc8867220",
+      "bytes": 6080
+    },
+    {
+      "source_row": 61561,
+      "local_label": "QSO",
+      "ra": 169.8796754,
+      "dec": 60.82272899,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=169.8796754&dec=60.82272899&scale=0.4&width=256&height=256",
+      "file": "data/external/QSO_61561.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.280202+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "488600b7b25c77570c4ef292d39468a8a614f6e5c096959cea522012dcdb7411",
+      "bytes": 6207
+    },
+    {
+      "source_row": 49770,
+      "local_label": "QSO",
+      "ra": 340.162587,
+      "dec": -8.799262446,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=340.162587&dec=-8.799262446&scale=0.4&width=256&height=256",
+      "file": "data/external/QSO_49770.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.280355+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "15db081dd1651be0ed5d60792d0cbbd38bc52c2d6a24fed09806135765b5f44b",
+      "bytes": 5987
+    },
+    {
+      "source_row": 89671,
+      "local_label": "STAR",
+      "ra": 112.2789467,
+      "dec": 32.07907431,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=112.2789467&dec=32.07907431&scale=0.4&width=256&height=256",
+      "file": "data/external/STAR_89671.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.288814+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "5f3d62bec3dfecb7853f0d61d41e7130789d6b3f0eef2490aeeeccad8abc1758",
+      "bytes": 5776
+    },
+    {
+      "source_row": 21925,
+      "local_label": "STAR",
+      "ra": 167.3721002,
+      "dec": 0.692626236,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=167.3721002&dec=0.692626236&scale=0.4&width=256&height=256",
+      "file": "data/external/STAR_21925.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.288908+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "0e6adf0706f0cb987350d5747d5ce39ab6d6a7398d18f5f8610735b2b178c4a7",
+      "bytes": 5398
+    },
+    {
+      "source_row": 46004,
+      "local_label": "STAR",
+      "ra": 311.4957432,
+      "dec": -5.653193428,
+      "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg?ra=311.4957432&dec=-5.653193428&scale=0.4&width=256&height=256",
+      "file": "data/external/STAR_46004.jpg",
+      "requested_at_utc": "2026-12-23T13:22:26.288993+00:00",
+      "scale_arcsec_per_pixel": 0.4,
+      "status": "ok",
+      "sha256": "3553c283fc73eccd4facc9c687428cf76ec5eb106cdf85a9b726db70f3011571",
+      "bytes": 6249
+    }
+  ],
+  "references": [
+    {
+      "title": "Kaggle - Sloan Digital Sky Survey DR18 Dataset",
+      "url": "https://www.kaggle.com/datasets/diraf0/sloan-digital-sky-survey-dr18"
+    },
+    {
+      "title": "SDSS - Magnitudes / Petrosian photometry",
+      "url": "https://www.sdss4.org/dr17/algorithms/magnitudes/"
+    },
+    {
+      "title": "SDSS - Measures of flux and magnitude",
+      "url": "https://www.sdss4.org/dr17/algorithms/fluxcal/"
+    },
+    {
+      "title": "SDSS SkyServer - Web service APIs",
+      "url": "https://skyserver.sdss.org/dr18/en/help/docs/api.aspx"
+    },
+    {
+      "title": "SDSS - Data use and acknowledgement",
+      "url": "https://www.sdss4.org/collaboration/citing-sdss/"
+    },
+    {
+      "title": "PyTorch - CrossEntropyLoss",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html"
+    },
+    {
+      "title": "scikit-learn - Common pitfalls: data leakage",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "started_at_utc": "2026-12-23T13:20:06.646368+00:00",
+  "config": {
+    "data": "data/raw/SDSS_DR18.csv",
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "test_size": 0.1,
+    "inner_val_size": 0.1,
+    "epochs": 60,
+    "patience": 10,
+    "batch_size": 2048,
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001,
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "threads": 4,
+    "models": [
+      "logistic",
+      "hist_gradient_boosting",
+      "mlp",
+      "mlp_photometry",
+      "mlp_no_engineering"
+    ]
+  },
+  "data_sha256": "fc8aeac8176af9b37a46b2bff7798c06bb9ae779099afff6bfdfc85cc156911e",
+  "raw_rows": 100000,
+  "unique_objects": 99999,
+  "removed_repeated_coordinates": 1,
+  "class_order": [
+    "GALAXY",
+    "QSO",
+    "STAR"
+  ],
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.10.19 (main, Dec  9 2025, 19:03:08) [Clang 21.1.4 ]",
+  "git_revision": "4b2afacb15d10046273420e618b53e83754fc494",
+  "git_dirty": true,
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "torch": "2.9.1+cpu",
+    "matplotlib": "3.10.8"
+  },
+  "finished_at_utc": "2026-12-23T13:22:24.469420+00:00",
+  "total_model_runs": 15
+}

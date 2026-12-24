@@ -1,0 +1,52 @@
+{
+  "raw_rows": 100000,
+  "original_columns": 43,
+  "predictor_columns": 42,
+  "class_counts": {
+    "GALAXY": 52343,
+    "STAR": 37232,
+    "QSO": 10425
+  },
+  "unique_class_counts": {
+    "GALAXY": 52342,
+    "STAR": 37232,
+    "QSO": 10425
+  },
+  "unique_rows": 99999,
+  "repeated_coordinate_rows": 1,
+  "exact_duplicate_rows": 0,
+  "literal_null_cells": 0,
+  "sentinel_minus9999_cells": 235,
+  "invalid_measurements_by_column": {
+    "i": 1,
+    "z": 3,
+    "petroR50_u": 59,
+    "petroR50_g": 10,
+    "petroR50_r": 9,
+    "petroR50_i": 37,
+    "petroR50_z": 108,
+    "psfMag_i": 1,
+    "psfMag_z": 3,
+    "expAB_i": 1,
+    "expAB_z": 3
+  },
+  "invalid_measurement_cells": 235,
+  "affected_rows": 187,
+  "negative_flux_cells_preserved": 209,
+  "negative_redshifts_preserved": 20827,
+  "excluded_columns": [
+    "objid",
+    "specobjid",
+    "run",
+    "rerun",
+    "camcol",
+    "field",
+    "plate",
+    "mjd",
+    "fiberid",
+    "ra",
+    "dec"
+  ],
+  "native_features_with_redshift": 31,
+  "engineered_features_with_redshift": 49
+}

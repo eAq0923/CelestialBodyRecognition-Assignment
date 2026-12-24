@@ -1,0 +1,15 @@
+{
+  "data": "data/raw/SDSS_DR18.csv",
+  "seeds": [42, 2026, 3407],
+  "test_size": 0.1,
+  "inner_val_size": 0.1,
+  "epochs": 60,
+  "patience": 10,
+  "batch_size": 2048,
+  "learning_rate": 0.002,
+  "weight_decay": 0.0001,
+  "hidden": [128, 64],
+  "dropout": 0.1,
+  "threads": 4,
+  "models": ["logistic", "hist_gradient_boosting", "mlp", "mlp_photometry", "mlp_no_engineering"]
+}
