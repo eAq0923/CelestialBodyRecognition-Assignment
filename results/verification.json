@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-12-23T12:51:46.668159+00:00",
+  "verified_at_utc": "2026-12-25T08:48:28.256109+00:00",
   "model_runs_checked": 15,
   "predictions_checked": 150000,
   "unique_validation_objects_across_seeds": 27074,
@@ -9,15 +9,15 @@
   "checkpoint_matches_saved_predictions": true,
   "inference_without_class_label": true,
   "training_source_sha256": {
-    "src/sdss_classifier/analysis.py": "28be702e38cae155e359ef9922ccb4abc482a782226428b8f8996ff072f11cd5",
-    "src/sdss_classifier/data.py": "b54ea9cca2883255c29897f8c618bdb9d391009cee51fa8d8b96ea2eacac23d3",
-    "src/sdss_classifier/experiment.py": "43cf75eeae3eb7784f696ded8cf469535375ae4e24243a9a8e29d04ee8bc8ddf",
-    "src/sdss_classifier/external.py": "9ac1dd9df71bcb3b862c777cd6cb2a34bed9d54f4988ba8ddda3bf291c48deb0",
-    "src/sdss_classifier/features.py": "05eb9787e6e98cc3f5c0ae059834c37b345a6a03415c57d9e1e2c0905b783eb5",
-    "src/sdss_classifier/io.py": "4fac7590e1a1c89dcf9578bb47ae1bda6a212f4f41c3b473feb061adb001386b",
-    "src/sdss_classifier/models.py": "6f3399df0b510fff110339089a6b86cbd4a46d5583a407f85669c5676d5279e6",
-    "src/sdss_classifier/report.py": "6bf4373d063a94dac2934efc4367367fea716bd189a661bd4a7590b63afa03fa",
-    "src/sdss_classifier/__init__.py": "8e20fa970156bf876322615c09bb3dbb25589e00454f9115c780476f76b0839b",
-    "src/sdss_classifier/__main__.py": "7bd6ac0cbb3178bec8bf7c14af4fa5b867ebcbe199c378bd6db14e640ee98687"
+    "src\\sdss_classifier\\analysis.py": "99105b43b973a44c30a9353ad006d4074ae992977c63764d721f3fbfc29afa20",
+    "src\\sdss_classifier\\data.py": "b54ea9cca2883255c29897f8c618bdb9d391009cee51fa8d8b96ea2eacac23d3",
+    "src\\sdss_classifier\\experiment.py": "43cf75eeae3eb7784f696ded8cf469535375ae4e24243a9a8e29d04ee8bc8ddf",
+    "src\\sdss_classifier\\external.py": "9ac1dd9df71bcb3b862c777cd6cb2a34bed9d54f4988ba8ddda3bf291c48deb0",
+    "src\\sdss_classifier\\features.py": "05eb9787e6e98cc3f5c0ae059834c37b345a6a03415c57d9e1e2c0905b783eb5",
+    "src\\sdss_classifier\\io.py": "4fac7590e1a1c89dcf9578bb47ae1bda6a212f4f41c3b473feb061adb001386b",
+    "src\\sdss_classifier\\models.py": "6f3399df0b510fff110339089a6b86cbd4a46d5583a407f85669c5676d5279e6",
+    "src\\sdss_classifier\\report.py": "ba21f737d543b69fda4db7bbea77bb893b1afa00845a3970aa73c5fbc680bf1c",
+    "src\\sdss_classifier\\__init__.py": "8e20fa970156bf876322615c09bb3dbb25589e00454f9115c780476f76b0839b",
+    "src\\sdss_classifier\\__main__.py": "7bd6ac0cbb3178bec8bf7c14af4fa5b867ebcbe199c378bd6db14e640ee98687"
   }
 }

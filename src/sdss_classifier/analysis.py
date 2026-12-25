@@ -33,6 +33,8 @@ def explore(data_path, output="results"):
     frame = load_data(data_path)
     unique = unique_objects(frame)
     clean = clean_observations(frame)
+    # unique_objects resets its index; align cleaned observations by source_row.
+    unique_clean = clean.iloc[unique["source_row"].to_numpy()].reset_index(drop=True)
     native = frame[PHOTO_COLUMNS + ["redshift"]].apply(pd.to_numeric, errors="coerce")
     invalid = clean.isna().sum()
     quality = {"raw_rows": len(frame), "original_columns": len(frame.columns)-2, "predictor_columns": len(frame.columns)-3,
@@ -70,6 +72,34 @@ def explore(data_path, output="results"):
     ax.set(xlabel="g - r (mag)", ylabel="u - g (mag)", xlim=(-1, 2.6), ylim=(-0.6, 3.6), title="Colour-colour diagram - fixed random sample")
     ax.legend(markerscale=3, frameon=False)
     save(fig, figures/"color_color.png")
+
+    # A direct redshift view complements the transformed feature panel below.
+    # The display range is only for readability; no rows are removed from data.
+    fig, ax = plt.subplots(figsize=(7.8, 4.2), constrained_layout=True)
+    for label in CLASSES:
+        values = unique_clean.loc[unique["class"] == label, "redshift"].dropna().clip(-0.02, 2.0)
+        ax.hist(values, bins=np.linspace(-0.02, 2.0, 100), density=True,
+            histtype="step", linewidth=1.7, label=label, color=COLORS[label])
+    ax.set_yscale("log")
+    ax.set(xlabel="redshift (display clipped to [-0.02, 2.0])", ylabel="Density (log scale)",
+        title="Redshift distribution by object class")
+    ax.legend(frameon=False)
+    save(fig, figures/"redshift_by_class.png")
+
+    # This is an empirical difference between the supplied PSF magnitude and
+    # the supplied band magnitude. The CSV does not establish that the latter
+    # is cModelMag, so the label deliberately avoids the official PSF-model name.
+    fig, ax = plt.subplots(figsize=(7.8, 4.2), constrained_layout=True)
+    for label in CLASSES:
+        values = unique_clean.loc[unique["class"] == label, "psfMag_g"] - unique_clean.loc[unique["class"] == label, "g"]
+        values = values.dropna().clip(-1, 3)
+        ax.hist(values, bins=70, histtype="step", linewidth=1.7, label=label, color=COLORS[label])
+    ax.set_yscale("log")
+    ax.set(xlabel="psfMag_g - g (mag; empirical profile difference)", ylabel="Observations (log scale)",
+        title="Profile-difference distribution by object class")
+    ax.legend(frameon=False)
+    save(fig, figures/"profile_difference.png")
+
     fig, axes = plt.subplots(1, 3, figsize=(10.5, 3.4), constrained_layout=True)
     for label in CLASSES:
         mask = unique["class"] == label

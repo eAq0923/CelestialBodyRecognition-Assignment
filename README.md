@@ -96,6 +96,7 @@ results/run_manifest.json      配置、依赖版本、运行环境、数据校�
 results/splits/                按原始行号记录每次训练/验证成员（Git 忽略）
 results/predictions/           每个验证样本的预测与概率（Git 忽略）
 results/figures/               EDA、对照实验、混淆矩阵和图像拼图
+docs/peer_version_comparison.md 同学版本对比与移植决策
 reports/report.md              可编辑中文实验报告
 output/pdf/sdss_dr18_report.pdf 最终 PDF 作业报告
 ```
